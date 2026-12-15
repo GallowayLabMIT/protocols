@@ -2,6 +2,9 @@
 Myco Testing
 ============
 
+Preclinical Modeling Core Myco Testing
+=======================================
+
 Myco testing is run by the Preclinical Modeling Core Facility in the Koch Institute most Tuesdays at 11am. If testing will not be run for a given week, an announcement will be posted on the iLab page where requests are submitted. Samples and requests through iLab need to be submitted before 10am on Tuesday. 
 
 Getting Access
@@ -39,7 +42,7 @@ Results
 * The KI Core Facilities use the Lonza MycoAlertTM PLUS Assay, a selective biochemical test that exploits the activity of mycoplasma enzymes which are found in all six of the main mycoplasma cell culture contaminants and the vast majority of 180 mycoplasma species, but are not present in eukaryotic cells.
 
 MycoGuard Mycoplasma PCR Detection Kit
----------------------------------------
+========================================
 
 We also have a PCR based myco kit in the lab, the `MycoGuard Mycoplasma PCR detection kit 2.0. <https://www.genecopoeia.com/product/mycoplasma-detection-kit/>`_ that can be used for myco testing.
 The test amplifies the rDNA region in the mycoplasma genome and a positive PCR product ranges in size from 260-280 bp.
