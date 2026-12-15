@@ -72,7 +72,7 @@ Training Details
      * If you need to do a longer sort for an experiment, you could sign up for the 1-hour assisted use, then separately sign up for more time immediately after to finish your sort.
 
 Sony MA-900
------------
+===========
 
 The Sony MA900 cell sorter has a `SOP <https://docs.google.com/document/d/1toqMY_qnDy0_YDkcEr2ktDJWcteKe0Pj42_scukqT5s/edit>`__ that you can follow for startup and shutdown.
 

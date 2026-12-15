@@ -2,47 +2,58 @@
 Cloning tips, tricks, and troubleshooting 
 =========================================
 
-PCRs 
-====
+Help! I got no colonies
+=======================
 
-- Try decreasing the annealing temp by a few degrees 
+Troubleshooting assemblies
+--------------------------
 
-- Run a temperature gradient, where you split a 50uL PCR reaction into 4x12.5uL and run each at a different annealing temp 
+- Are you sure you added all components to the assembly reaction? When in doubt, set up a new reaction.
+- Check out tips on the protocols for each type of assembly to increase reaction efficiency.
+- You can PCR amplify the assembly to determine whether any correct product formed. Choose primers that span fragment junctions.
+  (Note that simply running the assembly on a gel will not work, as there is not enough DNA to see bands.)
 
-- Redilute your template and/or primers 
+Troubleshooting transformations
+-------------------------------
 
-- In a pinch? You can use glycerol stock as template! Has worked well for Deon when using PrimeStar  
+- Double check that the antibiotic in the agar plate you used matches the antibiotic resistance of your plasmid product.
+- Be sure to outgrow plasmids containing kanamycin or chloramphenicol resistance before plating. Outgrow in SOC for 1 hour, but not much longer (1.7-mL tubes are not aerated, so the bacteria will eventually die).
+- For plasmids containing ccdB (usually alongside chloramphenicol resistance), be sure to transform ccdB resistant bacteria (not NEB Stable cells).
+  This usually applies to destination vectors, Harbor plasmids, and Janus/Multi-Janus vectors (but *not* to Gateway or Golden Gate assemblies that use these as inputs).
+- Try some of the other tips in the :doc:`transformation protocol </protocols/cloning/transformation>` to increase efficiency.
+- For plasmids prone to recombination, such as those with the lentiviral backbone (the LTRs, which have very similar sequences, recombine 
+  to form backbone-only products) use the following strategies:
 
-- PrimeStar PCR’s can be scaled down to as low as 10 uL. Run more cycles (ex. 60) to get more DNA. PrimeStar is actually cheaper with scaled down reactions!  
-
-- You can PCR off of a prior PCR’ed fragment to add in more sequences to the overhangs 
-
-- If you have long primer overhangs, you can increase the annealing temperature after a few cycles to what the temperature would be if the whole primer binds 
-
-- If nothing works, try the KOD Xtreme polymerase. Very expensive but very effective! 
-
-
-Gibsons
-=======
-- High background (Gibson assemblies): design your fragments such that no one fragment contains both the ori and antibiotic marker 
-
-- If possible choose templates to amplify from that have a different anitbiotic resistance than your product. 
-
-Golden Gates
-=============
-
-- Digest your fragments before the Golden Gate (dephosphorylate the vector as well) and gel extract. (If you have to DpnI digest a PCR’ed backbone, throw in the GoldenGate enzyme as well during that step) 
-
-- Set up a ligation reaction at the end of the Golden Gate. 
-
-- gel extract digested or PCR’ed fragments (especially important for PCR’ed fragment to remove the primers) 
+  - Perform a short transformation, incubating on ice only the recommended 20 minutes and not longer.
+  - Do not include an outgrowth step (this is not required for plasmids with ampicillin resistance).
+  - Always grow plates and cultures at 30ºC rather than 37ºC.
 
 
-Generally difficult assemblies
-==============================
+Designing cloning
+=================
 
-- You can PCR your GoldenGate or Gibson assembly reaction to test if there was correct assembly before transformation to save some time 
+Adding short sequences
+----------------------
 
-- Increase your transformation time (1 hour, or even several hours) 
+- To make point mutations, order primers with the mutations in the middle of the sequence (flanked by ~8 bp on either side). Typically,
+  it works well to order the forward and reverse primers with complementary sequences and use them with another pair of primers to generate 
+  two PCR fragments (forward with mutation + other reverse, reverse with mutation + other forward). These fragments can then be assembled via a Gibson reaction.
+- To insert very short sequences (<20 bp), add the sequence to the primer when amplifying a fragment with PCR, then use Gibson assembly. 
+  You can also PCR these fragments with new primers to add longer sequences.
+- To insert short sequences (<100 bp), try ligation with annealed oligos. Note that you can PCR the backbone to add restriction sites (also add
+  ~6 bp between the RE binding site and the end of the fragment for efficient digestion). For sequences up to ~60-100 bp, you can use two sets of annealed oligos.
+  (More than two likely will be too inefficient to work.)
+- To insert sequences 100-200 bp, your best bet is probably Golden Gate cloning from PCR fragments with custom connector sequences. This 
+  size of fragment is too long for annealed oligos but too short for Gibson assembly. 
 
-- Heat shock your NEB stable cells (30 seconds in 37C water bath, cool for 5min again on ice before plating/outgrowing)
+Designing Gibson assemblies
+---------------------------
+
+- Choose fragments such that no one fragment contains both the origin of replication and the antibiotic resistance cassette. 
+  This reduces background colonies.
+- When generating fragments that do not contain an antibiotic resistance cassette (i.e., most fragments that are not the vector backbone), try to choose 
+  templates that have a different antibiotic resistance from your final plasmid product. This reduces background colonies.
+- Gibson assemblies with >4 fragments will likely be inefficient. To reduce the number of fragments, perform an :ref:`overlap extension PCR <overlap_ext_pcr>`.
+  This will generate a single fragment from two shorter ones.
+- Avoid assembling a single fragment into a plasmid. Instead, generate two fragments to improve efficiency (and probably reduce PCR times!).
+  

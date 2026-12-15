@@ -24,7 +24,7 @@ if hasattr(time, 'tzset'):
 # -- Project information -----------------------------------------------------
 
 project = 'Galloway Lab Protocols'
-copyright = '2025, Galloway Lab. Shared under the Creative Commons 4.0 Attribution International license'
+copyright = '2026, Galloway Lab. Shared under the Creative Commons 4.0 Attribution International license'
 author = 'Galloway Lab'
 
 
@@ -190,6 +190,8 @@ html_context['downloads'].append( ('pdf', '/' +REPO_NAME+ '/' +current_language+
 
 def setup(app):
     from sphinx.util.texescape import tex_replacements
+    tex_replacements.append(('≤', r'\(\leq\)'))
+    tex_replacements.append(('≥', r'\(\geq\)'))
     tex_replacements.append(('μ', r'\(\mu\)'))
     tex_replacements.append(('°', r'\(^\circ\)'))
     tex_replacements.append(('℃', r'\(^\circ\)C'))

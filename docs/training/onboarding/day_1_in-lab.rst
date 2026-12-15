@@ -7,15 +7,20 @@ Before your first day in lab, be sure to complete required trainings and downloa
 Onboarding form 
 ---------------
 
-Complete the tasks on the lab 
-`Onboarding Form <https://mitprod.sharepoint.com/:b:/s/GallowayLab/EZsBE7z_J2lNj-mX6hkqCwkBOuqw3G_a8fSO2M_vI-Oi1w?e=yygej4>`_. 
-Have your mentor (or another lab member) check off each one. This list includes:
+Complete the tasks on the **lab Onboarding Form** (download the one for :download:`grad students/postdocs </_static/iap_files/2026.07.27_onboarding-form_grad-postdoc.pdf>` 
+or :download:`undergrads/visiting students </_static/iap_files/2026.07.27_onboarding-form_undergrad-visiting-student.pdf>`).
+The most recent forms are also located in `this folder <https://mitprod.sharepoint.com/:f:/s/GallowayLab/IgDFT2QaHvFyRK8T-mimny_OAWjTpmM18Te5DVKyJORWO10?e=KXd2iO>`_ 
+in the lab SharePoint.
+Check off each task as you complete it. This list includes:
 
-- Given access to lab software accounts (requested in :ref:`Day 0 <software>`)
-- Added the lab printer (``stephenie``)
-- Have appropriate card and key access to the lab 
-- Acquired a lab notebook
-- The two in-lab trainings described in the following sections
+1. Setting up webservices (you should've done this in :ref:`Day 0 <software>`)
+2. Obtaining access to webservices (you should've requested this in :ref:`Day 0 <software>`)
+3. Getting the appropriate physical lab setup (lab notebook, bench, etc.)
+4. Performing the required EHS trainings (online trainings in :ref:`Day 0 <ehs>`, in-person described below)
+5. Performing a walkthrough of the lab to familiarize yourself with its organization (see also the Lab Citizenship section below)
+6. Adding a photo of yourself for the lab website to `this folder <https://mitprod.sharepoint.com/:f:/s/GallowayLab/IgCB3AedU6JORrIMlIWW9UdQAVcKnwOU69Rr4hlMbVRB5TI?e=KmmG2E>`__ 
+   in the SharePoint
+
 
 Lab-specific safety training
 ----------------------------
@@ -23,8 +28,8 @@ Lab-specific safety training
 After completing all other safety trainings online, meet with the lab EHS rep to learn the relevant safety features of our lab (e.g., 
 location of eyewash stations, processes for chemical waste disposal). To confirm that you understand these procedures, you must submit a 
 Google form to be checked off by the lab EHS rep. This safety information is :doc:`documented here <../../general/lab_safety>`, and key 
-points are highlighted in the 
-`IAP 2025 lab-specific training slides <https://mitprod.sharepoint.com/:p:/s/GallowayLab/EffS_fJNCA1KgtfpJG7O6DgBQFc9nWfK2uXpOLrbIo9-lg?e=HzM0Cq>`_.
+points are highlighted in the lab-specific training slides 
+(`IAP 2025 <https://mitprod.sharepoint.com/:p:/s/GallowayLab/EffS_fJNCA1KgtfpJG7O6DgBQFc9nWfK2uXpOLrbIo9-lg?e=HzM0Cq>`_).
 
 For grad students and postdocs, an in-person training is also required for access to the room containing the autoclave, dishwasher, and ice 
 machine (room 56-415). Once you have completed the `Autoclave Safety Training <http://web.mit.edu/training/course.html?course=EHS00254w&sys=PS1>`_ 
@@ -36,9 +41,11 @@ Lab citizenship
 
 It is essential for lab members to display common courtesy and follow established procedures to ensure the lab runs smoothly. Professor Galloway 
 expects all lab members to contribute to the lab mission and uphold lab values, as described on the 
-`lab website <https://gallowaylab.mit.edu/bts/>`_ and internally 
-`here <https://mitprod.sharepoint.com/:p:/s/GallowayLab/EX3IEiFinshLuxgMlo7OOFcBP6OPoIPMCpJyrZk4CTOvmA?e=ToEa1S>`_ (IAP 2024). 
-On your first day in lab, a current lab member will walk you through the lab space and our digital organization. 
+`lab website <https://gallowaylab.mit.edu/bts/>`_ and internally in a lab meeting
+(`IAP 2026 <https://mitprod.sharepoint.com/:p:/s/GallowayLab/IQD9zyPd_-dBS5MBPrYZXVD7AabiBQJH33UpdkmKmh_5X9s?e=4uMhI5>`__). 
+On your first day in lab, a current lab member will walk you through the lab space and describe our digital organization. 
+This presentation 
+(`IAP 2026 <https://mitprod.sharepoint.com/:p:/r/sites/GallowayLab/_layouts/15/Doc.aspx?sourcedoc=%7B34FBAE9F-CA9A-40E5-B0BA-5EADE917E203%7D>`_) contains a good list of things to know.
 
 Maps for lab organization:
 
@@ -49,13 +56,15 @@ Maps for lab organization:
 
 Selected lab protocols to be familiar with:
 
-- :doc:`Lab safety <../../general/lab_safety>`
-- :doc:`Ordering materials and reagents <../../general/ordering>`
-- :doc:`Receiving orders <../../general/receiving>`
-- :doc:`Recycling <../../general/recycling>`
-- :doc:`Cleaning and autoclaving <../../general/clean_autoclave_guideline>`
-- :doc:`Basic TC procedures <../../protocols/tc/tc-basics/TC_basics>`
-- :doc:`Virus safety <../../protocols/tc/virus/virus_safety>`
+- :doc:`Lab safety </general/lab_safety>`
+- :doc:`Ordering materials and reagents </general/ordering>`
+- :doc:`Receiving orders </general/receiving>`
+- :doc:`Shipping </general/shipping>`
+- :doc:`Recycling </general/recycling>`
+- :doc:`Cleaning and autoclaving </general/clean_autoclave_guideline>`
+- :doc:`Plasmid database </general/plasmid_database>`
+- :doc:`Basic TC procedures </protocols/tc/tc-basics/TC_basics>`
+- :doc:`Virus safety </protocols/tc/virus/virus_safety>`
 
 
 Core facility access
