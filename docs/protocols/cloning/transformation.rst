@@ -60,7 +60,7 @@ Transformation of chemically competent bacteria
    Add the transformation mixture to the plate and gently shake in a lateral motion (shaking in a circular motion will only spread around the plate edges). 
    Collect used glass beads in the designated, bleach-containing box for disinfection and reuse.
 
-   **Spread with a pipette:** Using a P1000 pipette, add the transformation mixture to the plate. Holding the pipette as parallel
+   **Spread with a pipette/toothpick:** Using a P1000 pipette or toothpick, add the transformation mixture to the plate. Holding the pipette as parallel
    as possible to the plate, gently spread the liquid across the surface. Avoid scratching the agar. This is useful for plating multiple transformations on a single 
    plate—just make sure the liquid from separate transformations don't touch.
 

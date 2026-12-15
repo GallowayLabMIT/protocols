@@ -2,6 +2,9 @@
 Animal Facility
 ======================
 
+Adding Members to the Protocol
+------------------------------
+
 1. Go to https://atlas.mit.edu and go to the learning center, through the tab on the left.
 2. In the upper right, select **My Profile**, then **Join a Group** and select **68N: Mouse**.
 3. Complete all the required online trainings/forms that appear for group **68N: Mouse** under the **My Training Needs** tab.
@@ -95,23 +98,23 @@ For atypical vendors (i.e. MMRRC), these are covered by animal-import-export@mit
    * Contact person & email (current mouse manager)
    * Building/Room: 66-219
    * Protocol Title: Optimizing reprogramming efficiency by tailoring transgene expression
-   * CAC Protocol Number: 2305000528
+   * CAC Protocol Number: 2605000926 (as of 8/2026)
    * Campus housing location: 68N
 
 The form will also require information about the strain, vendor, expected pain category, age, and sex of the mice. When ordering both male and female mice, they require separate ordering forms.
 
 
 .. note:: 
-   When ordering throught MMRRC, a COU agreement will need to be filled out. This form will be sent in an email to either DCM or animal-import-export. They will forward this email to you.
+   When ordering through MMRRC, a COU agreement will need to be filled out. This form will be sent in an email to either DCM or animal-import-export. They will forward this email to you.
    The form (even if they say to fill it out) needs to be sent to Susan Watts in the TLO office (wattss@mit.edu) for them to sign.
 
 
 Recovering a cryopreserved embryo
 ----------------------------------
 
-Certain mouse strains are only available for purchase as a cryopreserved embryos. While companies do offer the service to rederive the strain in house, it is usually expensive.
+Certain mouse strains are only available for purchase as a cryopreserved embryo. While companies do offer the service to rederive the strain in house, it is usually expensive.
 DCM offers assisted reproductive services where they can implant cryopreserved embryos. You must fill out a `form <https://comp-med.mit.edu/form/webform-707>`_ to request the services.
-The cost is currently around $300.
+The cost is currently around $2300.
 
 Timed matings for embryo isolation
 -----------------------------------
@@ -129,6 +132,6 @@ Below is an example of a message in the mef_isolation channel. The schedule can 
 
 .. figure:: img/isolation.png
 
-
+The MEF isolation protocol can be found :doc:`here <animal_facility>`.
 
 
