@@ -12,8 +12,9 @@ Gel electrophoresis is a technique used to separate DNA fragments by size. DNA i
     50 mL is needed for a 2 comb gel, whereas 30 mL is sufficient for a 1 comb gel. To detect smaller fragments, higher concentrations of agarose (up to ~3% for ~100 bp fragments) can be used.
 
 2. Heat the mixture in a microwave until the agarose is completely dissolved (~1 min).
-3. Allow the solution to cool slightly before pouring it into a gel casting tray with a comb in place to create wells. 
-4. Let the gel solidify at room temperature for ~30 minutes.
+3. Add Ethidium Bromide from the dropper bottle. (1 drop per small gel or 2-3 drops for the largest gel mold)
+4. Allow the solution to cool slightly before pouring it into a gel casting tray with a comb in place to create wells. 
+5. Let the gel solidify at room temperature for ~30 minutes.
 
 
 .. _gel_extract: 
