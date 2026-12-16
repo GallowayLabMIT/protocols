@@ -5,7 +5,7 @@ Self-amplifying RNA IVT
 Self-amplifying RNAs (saRNA) are derived from positive-strand RNA viruses. They include elements called non-structural proteins that facilitate self-replication
 of the RNA molecule in the cytoplasm of the host cell. Proteins produced from saRNA molecules can persist for
 greater than 30 days in vitro and provide a way for sustained protein expression without the need for genomic integration.
-For more specifics, check out the paper on saRNA published by the lab in `2026. <https://www.sciencedirect.com/science/article/pii/S2667237526003036?via%3Dihub>`_
+For more specifics, check out the paper on saRNA published by the lab in `2026. <https://doi.org/10.1016/j.crmeth.2026.101602>`_
 
 The saRNA constructs we use in the lab are derived from the Venezuelan equine encephalitis (VEE) alphavirus. All constructs have been cloned from
 `Addgene Plasmid #58977 <https://www.addgene.org/58977/>`_ .
