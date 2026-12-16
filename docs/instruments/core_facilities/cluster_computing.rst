@@ -142,8 +142,12 @@ Check to make sure it's set up correctly:
 If it's not working, check `GitHub docs "Using SSH agent forwarding: Troubleshooting SSH agent forward" <https://docs.github.com/en/authentication/connecting-to-github-with-ssh/using-ssh-agent-forwarding#troubleshooting-ssh-agent-forwarding>`_
 for tips.
 
+.. note:: 
+    If you're using GitBash on Windows and ssh-agent works on PowerShell, but not GitBash, you may need to reinstall Git for Windows and select the Use external OpenSSH option during the installation process.
+    
 
-3. Link the shared data directory
+
+1. Link the shared data directory
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 We have a 20-TB shared data directory on the Engaging cluster. It is located at ``/orcd/data/katiegal/002``, which is an
