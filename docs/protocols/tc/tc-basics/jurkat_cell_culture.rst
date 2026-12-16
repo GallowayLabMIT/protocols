@@ -58,9 +58,9 @@ Method 3: centrifugation & resuspension
 Recommended when a complete medium change is required or when preparing cells for downstream experiments.
 
 1. Gently mix the cell suspension by pipetting up and down.
-3. Centrifuge at 400×g for 4-5 mins.
-4. Aspirate the supernatant.
-5. Resuspend the pellet in fresh complete medium at desired concentration.
+2. Centrifuge at 400×g for 4-5 mins.
+3. Aspirate the supernatant.
+4. Resuspend the pellet in fresh complete medium at desired concentration.
 
 
 Cryopreservation and Thawing
