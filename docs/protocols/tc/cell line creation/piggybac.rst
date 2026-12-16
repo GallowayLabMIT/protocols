@@ -8,8 +8,9 @@ usually integrates in higher copies. PiggyBac transposons integrate at TTAA site
 iPSC cell line creation using PiggyBac
 -----------------------------------------------
 
-1. **Day -1:** Seed iPSCs 1 day prior to reach 30-40% confluency the next day for transfection. From a confluent 24-well, put around 1/8 to 1/9th into a new 24-well to reach this confluency.
-2. **Day 0:** Transfect donor to transposase at a 3:1 mass ratio. See below:
+**Day -1:** Seed iPSCs 1 day prior to reach 30-40% confluency the next day for transfection. From a confluent 24-well, put around 1/8 to 1/9th into a new 24-well to reach this confluency.
+
+**Day 0:** Transfect donor to transposase at a 3:1 mass ratio. See below:
 
 .. note::
     Inclusion of p53DD during transfection significantly increases the transfection efficiency in iPSCs.
@@ -36,15 +37,17 @@ iPSC cell line creation using PiggyBac
 | 8    | Add 0.5 mL warm StemFlex per well and incubate overnight |                             |                                                      |
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
 
-1. **Day 1-2:** Media change cells with fresh StemFlex
-2. **Day 3:** Passage cells once they reach confluency. 
-3. Proceed to downstream clonal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
+**Day 1-2:** Media change cells with fresh StemFlex
+
+**Day 3:** Passage cells once they reach confluency. 
+
+**Day X:** Proceed to downstream `clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)
    
 .. important:: 
     If proceeding to DASIT selection, cells need to be passaged to dilute out the plasmid. Failure to allow the plasmid to dilute out can result in unintegrated cells surviving the selection process.
 
 
-293T and U2-Os line creation using PiggyBac
+293T and U2-OS line creation using PiggyBac
 ---------------------------------------------
 
 Seed your cells such that they will be around 20-30% confluent on the next day.
@@ -57,14 +60,17 @@ Cell type       Seeding amount (per 24 well)
 U2-OS           10k cells
 =========       ============================
 
-1. **Day -1:** Seed cells according to recommend counts above. 
-2. **Day 0:** Co-transfect the donor plasmid and transposase at a 3:1 mass ratio.
+**Day -1:** Seed cells according to recommend counts above. 
+
+**Day 0:** Co-transfect the donor plasmid and transposase at a 3:1 mass ratio.
    
 .. note::
     KO-DMEM/PEI can be used as the transfection reagent. Be sure to include some untransfected wells with only KO-DMEM/PEI to monitor cell death.
 
-3. **Day 1:** Media change cells. Allow cells to outgrow.
-4. Proceed to downstream cloncal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
+
+**Day 1:** Media change cells. Allow cells to outgrow.
+
+**Day X:** Proceed to downstream `clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)
 
 .. important:: 
     If proceeding to DASIT selection, cells need to be passaged to dilute out the plasmid. Failure to allow the plasmid to dilute out can result in unintegrated cells surviving the selection process.

@@ -67,19 +67,25 @@ Below is a table of to most-used functional DASIT selection constructs in the la
   5002                Lentivirus (EF1a-WPRE)    Puro
   =================== ======================= ======================
 
-DASIT modRNA selection
------------------------
+
+.. important::
+    Before you begin, if your cell have been transfected with a plasmid, you must passaged them once before performing DASIT selection to dilute out the plasmid. If not, you risk unintegrated cells surviving selection.
+
+
+
+DASIT modRNA selection (iPSCs)
+-------------------------------
 
 Selection using DASIT modRNA works particularly well for iPSCs, but not as well for other cell types that take longer to kill (i.e. 293Ts).
 
 1. Follow protocols for :doc:`iPSC modRNA transfection <ipsc_transfection>`
-2. 1 dpt: Perform a full media change. Include antibiotic in this media.
+2. **1 dpt:** Perform a full media change. Include antibiotic in this media.
 
    * **Puro:** 1:1000 dilution
    * **Zeocin:** 1:6666 dilution
   
-3. 2 dpt: Refresh antibiotic media.
-4. 3 dpt+: Remove antibiotic media. Allow cells to outgrow 3-4 days before passaging/use in downstream experiments.
+3. **2 dpt:** Refresh antibiotic media.
+4. **3 dpt+:** Remove antibiotic media. Allow cells to outgrow 3-4 days before passaging/use in downstream experiments.
 
 .. note::
     If there is significant death in the well, it may take longer for cells to outgrow. You can passage cells at ~50% confluency to a new well to
@@ -110,3 +116,4 @@ of 5 has yielded good results.
 
 DASIT iMN selection
 --------------------
+

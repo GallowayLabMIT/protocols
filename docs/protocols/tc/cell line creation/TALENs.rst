@@ -53,9 +53,9 @@ iPSC line creation using TALENs
 
 **Day 2:** Allow cells to outgrow to 80% confluency before passaging.
 
-**Day X:** Proceed to downstream clonal isolation protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
+**Day X:** Proceed to downstream `clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)
 
-293T and U2-Os line creation using TALENs
+293T and U2-OS line creation using TALENs
 -------------------------------------------
 
 TALENs have also been used to edit HEK293Ts and U2-OS cells int he lab. Recommended seeding densities for 304-40% confluency the next day are listed below:
@@ -76,4 +76,4 @@ U2-OS           7.5k cells
 
 **Day 1:** Perform a full media change. Allow cells to outgrow.
 
-**Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream clonal isolation protocols (DASIT, colony-picking, flow sorting, dilution, etc.)  
+**Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream `clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)  
