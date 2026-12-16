@@ -19,8 +19,8 @@ contain an AT directly downstream of the T7 promoter element where simultaneousl
 saRNA IVT protocol
 -------------------
 
-1. Linearize the saRNA DNA template by MluI digestion. See :doc: `restriction enzyme digest <digest>` for protocol.
-2. :doc: `DNA clean-up <dna_cleanup>` the digested template
+1. Linearize the saRNA DNA template by MluI digestion. See :doc:`restriction enzyme digest <digest>` for protocol.
+2. :doc:`DNA clean-up <dna_cleanup>` the digested template
 3. Assemble IVT reaction as follows using the `HiScribe T7 High Yield RNA Synthesis Kit: <https://www.neb.com/en-us/products/e2040-hiscribe-t7-high-yield-rna-synthesis-kit>`_
 
     .. important::
@@ -49,9 +49,29 @@ saRNA IVT protocol
     .. note::
         There are 50 ug and 500 ug versions of the `Monarch RNA cleanup Kit <https://www.neb.com/en-us/products/t2040-monarch-spin-rna-cleanup-kit-50-ug>`_. The 500 ug kit can be used
         when pooling multiple reactions together, otherwise the 50 ug columns provide sufficient yield.
+7. Nanodrop samples
+8. Set aside a small aliquot (~500 ng) of saRNA for quality control testing
+9. Aliquot remaining saRNA and store at -80C
 
-7. Run a small sample on an agarose gel made with SYBR Safe for quality control
-   
+IVT Quality Control (RNA Gel Electrophoresis)
+----------------------------------------------
+It is important after synthesizing saRNA that one checks the product is the expected length. The easiest way to do this
+is to run a small sample of the product on an agarose gel.
+
+
+1.  Prepare an :doc:`agarose gel <gel_electrophoresis>` with SYBR safe. Let cool for at least 30 minutes.
+
+  .. important:: 
+    Ethidium bromide does not stain ssRNA very well, prepare your gel using SYBR safe! Dilute SYBR safe 10,000x.
+
+
+2.  Prepare RNA samples for gel electrophoresis. Add the RNA sample to a PCR tube containing 8 µL of NEB 2X RNA Loading Dye (blue reagent).
+
+  .. note:: 
+    You want >500 ng RNA to resolve on SYBR safe gel.
+
+3.  In parallel, prep a `ssRNA ladder <https://www.neb.com/products/n0362-ssrna-ladder#Product%20Information>`_ to serve as a standard. Use 2 µL ssRNA + 8 µL RNA loading dye.
+4.  Incubate samples and ssRNA ladder at 90 C for 3 minutes, and immediately place on ice for 2 minutes. This is to denature RNA secondary structure so it can be resolved on a native agarose gel.
+5.  Run your denatured RNA samples on a gel to confirm product size. 
     .. note::
         The length of the saRNA **IS NOT** the length of the plasmid. The length can be calculated from the T7 promoter to the MluI digest site on the plasmid map. This is around ~2000 bp less than the total plasmid size. 
-8. Aliquot saRNA and store at -80C
