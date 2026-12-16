@@ -7,13 +7,20 @@ Protocol
 
 Any existing qPCR assay performed efficiently using standard cycling conditions may be converted to a fast qPCR assay with KAPA SYBR FAST qPCR Kits. Typically, re-optimization of reaction parameters is required.
 
-qPCR is performed at the MIT BioMicro Center on a Roche LightCycler 480 using SYBR Green MasterMix. Roche's documentation is `here </docs/_static/files/roche_light_cycler-manual.pdf>`__.
+qPCR is performed at the MIT BioMicro Center on a Roche LightCycler 480 using SYBR Green MasterMix. 
+Roche's documentation is `here </docs/_static/files/roche_light_cycler-manual.pdf>`__, and our protocol for operating the instrument is :doc:`here </instruments/core_facilities/lightcycler>`.
 
 .. tip:: 
     To do qPCR with HEK293T RNA, use about one million cells as input to the Monarch Total RNA Miniprep Kit and elute into at least 50 µL. 
     Be sure to do the optional "on-column" DNase I treatment to prevent contamination with genomic or plasmid DNA.
     cDNA can then be prepared using the ProtoScript First Strand cDNA Synthesis Kit with oligo-dT primers.
     Include a control without reverse transcriptase to ensure qPCR amplification is not coming from residual DNA.
+
+.. tip:: 
+    For analysis of HEK293T RNA, the following primer pairs can be used for normalization
+    ActB: **CTACCTCATGAAGATCCTCACC** and **AGTTGAAGGTAGTTTCGTGGAT**
+    GAPDH: **GTATCGTGGAAGGACTCATGAC** and **ACCACCTTCTTGATGTCATCAT**
+
 
 1. Master Mix Preparation
 ---------------------------------
@@ -57,7 +64,7 @@ qPCR is performed at the MIT BioMicro Center on a Roche LightCycler 480 using SY
 3. qPCR
 ---------------------------------
 
-#. If applicable, select fast mode on the instrument.
+#. Run the plate on the Roche LightCycler 480 II at the BMC (instrument protocol :doc:`here </instruments/core_facilities/lightcycler>`). If applicable, select fast mode on the instrument.
 #. Confirm that the qPCR protocol to be used conforms to the following parameters:
 
 +--------------------+---------------------------------+------------------------------------+
@@ -100,12 +107,12 @@ qPCR is performed at the MIT BioMicro Center on a Roche LightCycler 480 using SY
 
 4. Data Analysis
 ---------------------------------
-#. Data analysis is dependent on experimental design. Refer to the instrument guidelines for more information on how to perform the appropriate data analysis.
+When the run has finished, run an appropriate analysis on the Roche software and export the data to Smithsonian in the ``qPCR`` folder.
+The exported data can be loaded in python using ``rushd`` (documentation `here <https://gallowaylabmit.github.io/rushd/en/main/>`_); 
+see the notebook ``analysis_tutorials/qPCR-example.ipynb`` in the `example-training <https://github.com/GallowayLabMIT/example-training.git>`_ repo
+for tips.
 
-.. tip:: 
-    For analysis of HEK293T RNA, the following primer pairs can be used for normalization
-    ActB: **CTACCTCATGAAGATCCTCACC** and **AGTTGAAGGTAGTTTCGTGGAT**
-    GAPDH: **GTATCGTGGAAGGACTCATGAC** and **ACCACCTTCTTGATGTCATCAT**
+Data analysis is dependent on experimental design. Refer to the instrument guidelines for more information on how to perform the appropriate data analysis.
 
 .. |registered| unicode:: U+00AE
 .. |degree| unicode:: U+00B0
