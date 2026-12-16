@@ -21,8 +21,9 @@ pKG0XXXX            Target
 iPSC line creation using TALENs
 ----------------------------------
 
-1. Seed 1x10^5 cells in a rhLaminin-521 coated 24-well one day prior.
-2. Transfect 600 ng of each plasmid using Lipofectamine STEM. See sample overview below:
+**Day -1:** Seed 1x10^5 cells in a rhLaminin-521 coated 24-well one day prior.
+
+**Day 0:** Transfect 600 ng of each plasmid using Lipofectamine STEM. See sample overview below:
 
 **Lipofectamine STEM Transfection Overview (24-well format)**
 
@@ -48,12 +49,14 @@ iPSC line creation using TALENs
 | 8    | Add 0.5 mL warm StemFlex per well and incubate overnight |                             |                                                  |
 +------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
 
-3. One day post transfection, perform a full media change.
-4. Allow cells to outgrow to 80% confluency before passaging.
-5. Proceed to downstream clonal isolation steps (DASIT, colony-picking, flow sorting, dilution, etc.)
+**Day 1:** One day post transfection, perform a full media change.
+
+**Day 2:** Allow cells to outgrow to 80% confluency before passaging.
+
+**Day X:** Proceed to downstream clonal isolation protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
 
 293T and U2-Os line creation using TALENs
------------------------------------
+-------------------------------------------
 
 TALENs have also been used to edit HEK293Ts and U2-OS cells int he lab. Recommended seeding densities for 304-40% confluency the next day are listed below:
 
@@ -64,11 +67,13 @@ Cell type       Seeding amount (per 96 well)
 U2-OS           7.5k cells
 =========       ============================
 
-1. **Day -1:** Seed desired cells at recommend ratio above. Well size can be scaled up.
-2. **Day 0:** Co-transfect the TALEN plasmids and your donor plasmid with locus-specific recognition sites at a 1:1:1 mass ratio. 
+**Day -1:** Seed desired cells at recommend ratio above. Well size can be scaled up.
+
+**Day 0:** Co-transfect the TALEN plasmids and your donor plasmid with locus-specific recognition sites at a 1:1:1 mass ratio. 
 
 .. note::
     KO-DMEM/PEI can be used as the transfection reagent. Be sure to include some untransfected wells with only KO-DMEM/PEI to monitor cell death.
 
-3. **Day 1:** Perform a full media change. Allow cells to outgrow.
-4. **Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream clonal isolation protocols (DASIT, colony-picking, flow sorting, dilution, etc.)  
+**Day 1:** Perform a full media change. Allow cells to outgrow.
+
+**Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream clonal isolation protocols (DASIT, colony-picking, flow sorting, dilution, etc.)  

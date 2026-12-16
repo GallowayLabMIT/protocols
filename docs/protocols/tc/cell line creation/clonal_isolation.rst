@@ -1,9 +1,18 @@
 Clonal Isolation
 =================
 
+PiggyBac antibiotic concentrations
+=========   ====================
+Cell type   Puro
+=========   ====================
+293T        1.0 μg/mL (10,000x)
+U2-OS       0.25 μg/mL (40,000x)
+=========   ====================
+
+
 There are many different methods for selecting clones after generating a cell line. Here we cover the follow:
 
-* 
+* DASIT
 * Limiting dilution
 * Flow sorting
 * Re-picking

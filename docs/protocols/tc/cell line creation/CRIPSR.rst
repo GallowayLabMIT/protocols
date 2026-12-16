@@ -34,3 +34,50 @@ Rogi2 sgRNA      50 ng
 4. **Day 2:** Depending on the health of your cells/confluency, passage onto a 6-well plate. If cells are not ready, perform a full media change to remove the transfection reagents.
 5. **Day 3:** If cells were not passaged on Day 2, passage here. Proceed to downstream clonal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
 6. **Day X:** After clonal isolation, be sure to save a small aliquot of cells for genotyping analysis
+
+
+
+iPSC line creation using CRISPR
+--------------------------------
+
+**Day -1:** Seed iPSCs on a laminin coated plate at 24-well scale to reach ~30% confluency the follow day
+
+**Day 0:** Co-transfect the iPSCs with Lipofectamine STEM with one of the combinations below:
+
+* Cas9 expression plasmid + sgRNA plasmid targeting the safe harbor locus + HDR donor plasmid + (optional: p53DD modRNA)
+* AIO Cas9 & sgRNA plasmid  + HDR donor plasmid + (optional: p53DD modRNA)
+
+.. note::
+    Be sure to include a well with a control HDR donor plasmid only (this will give background fluorescence from the landing pad and an indicator for dilution out of the HDR plasmid)
+
+
+**Lipofectamine STEM Transfection Overview (24-well format)**
+
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| Step | Tube                                                     | Components                  | Amount per Well                                  |
++======+==========================================================+=============================+==================================================+
+|| 1   || Tube 1                                                  || OptiMEM\                   || 22 µL\                                          |
+||     ||                                                         || Lipofectamine Stem Reagent || 3 µL                                            |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+|| 2   || Tube 2                                                  || OptiMEM\                   || 25 µL - DNA volume\                             |
+||     ||                                                         || DNA                        || 600 ng HDR\+ 400 ng Cas9/sgRNA  \+ 400 ng p53DD |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 3    | Add Tube 2 into Tube 1 and mix well                      |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 4    | Incubate 10 minutes at room temperature                  |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 5    | Rinse cells with PBS -/- and add 0.5 mL OptiMEM          |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 6    | Add 50 µL complex to each well and swirl to distribute   |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 7    | Incubate 4 hours at 37°C with 5% CO₂                     |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--------------------------------------------------+
+| 8    | Add 0.5 mL warm StemFlex per well and incubate overnight |                             |                                                  |
++------+----------------------------------------------------------+-----------------------------+--
+
+**Day 1:** Perform a full media change. Allow cells to outgrow
+
+**Day X:** Proceed to downstream clonal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
+
+.. note:: 
+    We have observed p53DD modRNA boosts knock-in efficiency in co-transfection
