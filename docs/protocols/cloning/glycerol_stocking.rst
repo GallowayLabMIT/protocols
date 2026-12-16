@@ -28,4 +28,7 @@ Bacterial plates keep well for ~1 month at 4ºC, but may dry out or be contamina
    .. note:: 
         Avoid overfilling the cryovials, as this makes them hard to open. The maximum capacity is 1.8 mL to allow room for expansion upon freezing.
 
-8. Store the cyrovials in the designated pKG boxes at -80ºC. Put one cryovial per box. 
+8. Store the cryovials in the designated pKG boxes at -80ºC. Put one cryovial per box.
+
+   .. note::
+      The third pKG stock box is kept in Nokk on the 5th floor. The current third pKG stock box is in Queen Iduna. It is the responsibility of the person who finishes the box to bring it up to Nokk.

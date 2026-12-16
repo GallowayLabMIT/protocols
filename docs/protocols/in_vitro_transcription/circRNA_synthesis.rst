@@ -111,6 +111,6 @@ The protocol for IVT is adapted from the `NEB HiScribe protocol <https://www.neb
 
 
 
-.. note::
+.. warning:: 
 
-  TODO: Add image of QC
+  Add image of QC
