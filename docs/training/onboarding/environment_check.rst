@@ -129,6 +129,7 @@ Instead, to start, it's good to check that you can edit one of the files.
    - Adrian Shenvi (2026-07-28)
    - Rohan Thakur (2026-08-18)
    - Joey Huang (2026-08-19)
+   - Justin Paek (2026-12-16)
 
 The next frontier
 -----------------
