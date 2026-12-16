@@ -144,10 +144,9 @@ for tips.
 
 .. note:: 
     If you're using GitBash on Windows and ssh-agent works on PowerShell, but not GitBash, you may need to reinstall Git for Windows and select the Use external OpenSSH option during the installation process.
-    
 
 
-1. Link the shared data directory
+3. Link the shared data directory
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 We have a 20-TB shared data directory on the Engaging cluster. It is located at ``/orcd/data/katiegal/002``, which is an
