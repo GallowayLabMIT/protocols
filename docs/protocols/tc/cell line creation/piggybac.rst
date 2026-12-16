@@ -1,7 +1,7 @@
 PiggyBac
 ============
 
-This protocol describes a step-by-step transfection and DASIT selection of piggyBac constructs in iPSCs.
+This protocol describes a step-by-step transfection and DASIT selection of piggyBac constructs in iPSCs and other cell types.
 The piggyBac transposon backbone is pKG4859 and can be used as a Harbor in Golden Gate reactions. This backbone has long ITRs and
 usually integrates in higher copies. PiggyBac transposons integrate at TTAA sites in the genome and preferentially at transcription start sites.
 
