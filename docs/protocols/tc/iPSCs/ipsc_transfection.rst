@@ -36,12 +36,15 @@ Empirically determined reagent amounts to use:
 Protocol
 --------
 
-1. One day prior to transfection, seed healthy iPSCs on Geltrex-coated plates with ROCK inhibitor (Ri), at a density equivalent to 100,000 
-   (1e5) cells/well in a 24-well plate.
+1. One day prior to transfection, seed healthy iPSCs on Geltrex or Laminin-coated plates with ROCK inhibitor (Ri), at a density equivalent to 50K - 100K cells/well in a 24-well plate.
 
     - Dissociate iPSCs to single cells for seeding using :ref:`Gentle Cell Dissociation Reagent <gcdr-dissociation>`.
     - Addition of Ri is important to promote survival of single cells.
     - The equivalent density for a 96-well plate is 20,000 (2e4) cells/well; for a 6-well plate it is 500,000 (5e5) cells/well.
+
+   .. tip::
+      Splitting a confluent well 1:8 typically gives a good seeding density for next-day transfection in a 24-well plate.
+
 
 2. On the day of transfection, first prepare condition mixes of nucleic acid (pDNA or mRNA) diluted in Opti-MEM for a final volume of 
    5µL (96-well plate), 25µL (24-well plate), or 125µL (6-well plate) per well. These volumes are specified in the 
@@ -52,11 +55,12 @@ Protocol
 3. If using Lipofectamine 3000 or Lipofectamine Stem, prepare the reagent master mix. Dilute the appropriate volume of reagent in Opti-MEM
    for a final volume of 5µL (96-well plate), 25µL (24-well plate), or 125µL (6-well plate) per well.
 4. Add the FuGENE® HD reagent or Lipofectamine master mix to each condition mix to form the final complexes. Incubate for 10 minutes at room temperature.
-5. Add the final complexes dropwise to the cells, 5µL (96-well plate), 25µL (24-well plate), or 125µL (6-well plate) per well for FuGENE® HD
+5. While the complexes are incubating, replace the culture medium with Opti-MEM (100µL/well for a 96-well plate, 500µL for 24-well, 2mL for 6-well).
+6. Add the final complexes dropwise to the cells, 5µL (96-well plate), 25µL (24-well plate), or 125µL (6-well plate) per well for FuGENE® HD
    transfections, and twice that amount for Lipofectamine transfections.
-6. Gently rock the plate back-and-forth, side-to-side to distribute the complexes. Return the cells to the incubator.
-7. After 4-6 hours, media change to fresh mTeSR-Plus to remove the transfection reagent and Ri. Waiting longer than this may compromise cell health.
-8. Analyze expression via microscopy or :doc:`flow cytometry </protocols/tc/tc-basics/flow_cytometry>`, or continue with downstream experimental steps.
+7. Gently rock the plate back-and-forth, side-to-side to distribute the complexes. Return the cells to the incubator.
+8. After 4-6 hours, add fresh mTeSR-Plus or StemFlex (without antibiotics) on top of the Opti-MEM without removing it (100µL/well for a 96-well plate, 500µL for 24-well, 2mL for 6-well). Waiting longer than this may compromise cell health.
+9. Analyze expression via microscopy or :doc:`flow cytometry </protocols/tc/tc-basics/flow_cytometry>`, or continue with downstream experimental steps.
 
    - mRNA expression peaks at ~12 hours post-transfection.
    - pDNA expression is visible at 24 hours post-transfection (1 dpt) and increases through at least 3 dpt.

@@ -2,7 +2,12 @@
 STRAIGHT-IN Line Procedure
 =================================
 
-This protocol describes the step-by-step integration of Donor plasmids using the STRAIGHT-IN (Dual) platform to generate genetically modified hiPSC lines. The procedure begins with a STRAIGHT-IN hiPSC acceptor line, derived from either LU99 (from Leiden) or iPS11 backgrounds.
+
+Background
+--------------
+
+
+This protocol describes the step-by-step integration of Donor plasmids using the `STRAIGHT-IN (Dual) <https://doi.org/10.1038/s41551-026-01677-9>`_ platform to generate genetically modified hiPSC lines. The procedure begins with a STRAIGHT-IN hiPSC acceptor line, derived from either LU99 (from Leiden) or iPS11 backgrounds.
 We currently possess two types of acceptor lines:
 
 * **Single landing pad lines:** iPS11 background only

@@ -139,7 +139,10 @@ After being given access:
 3. On the web version, select the **Sync** button in the top tab:
 
     .. image:: img/onedrive_sync_2026.png
-        :alt: The sync button is the fourth button across.
+      :alt: The OneDrive sync button is second from the right, next to the purple create or upload button 
+      :align: center
+      :width: 80%
+
 
 4. This will trigger the OneDrive software you installed. It will ask you for a local folder
    to sync into (the default location is usually fine). After several minutes, it will show "OneDrive is up to date", and all files

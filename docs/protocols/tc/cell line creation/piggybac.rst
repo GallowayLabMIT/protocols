@@ -1,13 +1,18 @@
-==============================================
-PB Integration and DASIT Selection in iPSCs
-==============================================
+PiggyBac
+============
 
-This protocol describes a step-by-step transfection and DASIT selection of piggyBac constructs in iPSCs.
+This protocol describes a step-by-step transfection and DASIT selection of piggyBac constructs in iPSCs and other cell types.
 The piggyBac transposon backbone is pKG4859 and can be used as a Harbor in Golden Gate reactions. This backbone has long ITRs and
 usually integrates in higher copies. PiggyBac transposons integrate at TTAA sites in the genome and preferentially at transcription start sites.
 
-1. Seed iPSCs 1 day prior to reach 30-40% confluency the next day for transfection. From a confluent 24-well, put around 1/8 to 1/9th into a new 24-well to reach this confluency.
-2. Day 0: Follow procedure below
+iPSC cell line creation using PiggyBac
+-----------------------------------------------
+
+1. **Day -1:** Seed iPSCs 1 day prior to reach 30-40% confluency the next day for transfection. From a confluent 24-well, put around 1/8 to 1/9th into a new 24-well to reach this confluency.
+2. **Day 0:** Transfect donor to transposase at a 3:1 mass ratio. See below:
+
+.. note::
+    Inclusion of p53DD during transfection significantly increases the transfection efficiency in iPSCs.
 
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
 | Step | Tube                                                     | Components                  | Amount per Well                                      |
@@ -16,7 +21,7 @@ usually integrates in higher copies. PiggyBac transposons integrate at TTAA site
 ||     ||                                                         || Lipofectamine Stem Reagent || 3 µL                                                |
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
 || 2   || Tube 2                                                  || OptiMEM\                   || 25 µL - DNA volume\                                 |
-||     ||                                                         || DNA                        || 600 ng donor + 400 ng PB Transposase + 400 ng p53DD |
+||     ||                                                         || DNA                        || 600 ng donor + 200 ng PB Transposase + 400 ng p53DD |
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
 | 3    | Add Tube 2 into Tube 1 and mix well                      |                             |                                                      |
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
@@ -31,16 +36,35 @@ usually integrates in higher copies. PiggyBac transposons integrate at TTAA site
 | 8    | Add 0.5 mL warm StemFlex per well and incubate overnight |                             |                                                      |
 +------+----------------------------------------------------------+-----------------------------+------------------------------------------------------+
 
-2. Day 1-2: Media change cells with fresh StemFlex
-3. Day 3: Passage cells once they reach confluency. Seed cells to reach 30-40% confluency the next day for DASIT selection.
+1. **Day 1-2:** Media change cells with fresh StemFlex
+2. **Day 3:** Passage cells once they reach confluency. 
+3. Proceed to downstream clonal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
    
-    .. note:: 
-        Cells need to be passaged before DASIT selection to dilute out the plasmid. Failure to allow the plasmid to dilute out can result in unintegrated cells surviving the selection process.
+.. important:: 
+    If proceeding to DASIT selection, cells need to be passaged to dilute out the plasmid. Failure to allow the plasmid to dilute out can result in unintegrated cells surviving the selection process.
 
-4. Day 4: Transfect DASIT modRNA following the protocol outlined in `iPSC modRNA transfection <ipsc_transfection>`
-   a. DASIT (eGFP-Puro): pKG4001, pKG5002
-   b. DASIT (ALFA-Puro): pKG4002
-5. Day 5: Start antibiotic selection (either Puro/Zeo/Blast based on DASIT construct)
-6. Day 6: Refresh antibiotic. Be sure to do at least one PBS wash.
-7. Day 7: Remove antibiotic and place cells in fresh media. 
-8. Day 8+: Allow cells to outgrow. Continue passage to expand and freeze down lines. 
+
+293T and U2-Os line creation using PiggyBac
+---------------------------------------------
+
+Seed your cells such that they will be around 20-30% confluent on the next day.
+Recommended rough seeding counts are:
+
+=========       ============================
+Cell type       Seeding amount (per 24 well)
+=========       ============================
+293T            40k cells
+U2-OS           10k cells
+=========       ============================
+
+1. **Day -1:** Seed cells according to recommend counts above. 
+2. **Day 0:** Co-transfect the donor plasmid and transposase at a 3:1 mass ratio.
+   
+.. note::
+    KO-DMEM/PEI can be used as the transfection reagent. Be sure to include some untransfected wells with only KO-DMEM/PEI to monitor cell death.
+
+3. **Day 1:** Media change cells. Allow cells to outgrow.
+4. Proceed to downstream cloncal selection protocols (DASIT, colony-picking, flow sorting, dilution, etc.)
+
+.. important:: 
+    If proceeding to DASIT selection, cells need to be passaged to dilute out the plasmid. Failure to allow the plasmid to dilute out can result in unintegrated cells surviving the selection process.

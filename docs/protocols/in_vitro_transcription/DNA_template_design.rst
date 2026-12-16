@@ -1,31 +1,58 @@
 Design and preparation of DNA IVT template
 =============================================
-We currently have three harbors (pHAs) for IVT: 
-
-  * pKG01864: contains human beta globin 5' and 3' UTRs 
-  * pKG01834: contains the 5' and 3' UTRs from the Pfizer-BioNTech COVID-19 vaccine
-  * pKG03198: contains human beta globin 5' and 3' UTRs AND polyA is encoded on the plasmid
+We currently have three harbors (pHAs) for IVT. pKG03198 and pKG01864 are compatible with BsaI Golden Gate of a pPV2: 
+ 
+  * **pKG01834:** contains the 5' and 3' UTRs from the Pfizer-BioNTech COVID-19 vaccine
+  * **pKG01864:** contains human beta globin 5' and 3' UTRs 
+  * **pKG03198:** contains human beta globin 5' and 3' UTRs AND polyA is encoded on the plasmid
 
 .. important::
-  When making new DNA IVT templates, use pKG03198! This plasmid already encodes the polyA and the template is generated with a simple MluI digest.
+  Unless the Pfizer-BioTech UTRs are desired, one should only use **pKG3198** for designing new IVT templates.
 
 
-Creating a new IVT template plasmid
--------------------------------------
-pKG03198 is compatible with existing pPV2s for BsaI golden gate cloning, as is pKG01864.
-
-If a desired CDS is not available, you can either 1) make a pPV2 or 2) clone directly into pKG01864 via Gibson. If proceeding with option 2, the plasmid backbone can be PCR amplified with the following primers: 
-
-    VECTOR-FWD: 5'-ctcgagctcaagcttcgaattcac-3'
-
-    VECTOR-REV: 5'-gaccggtagcgtgcttt-3'
-
-
-Generating IVT linear DNA template from an IVT template plasmid
+Generating linear DNA IVT templates
 -----------------------------------------------------------------
 
-Our IVT platform relies either on MluI digestion (pKG03198 backbone) or on PCR amplification (pKG01864 or pKG01834 backbone) using a universal primer pair and a plasmid harboring the CDS of interest as template to generate the IVT template. 
-The forward and reverse primers bind to the 5' and 3' beta globin UTR, respectively.  The forward and reverse primers also encode the T7 polymerase promoter and the polyA tail, respectively. 
+There are two ways to generate a linear DNA IVT template:
+
+1. MluI digestion (pKG03198 backbone) or 
+2. PCR amplification (pKG01864 or pKG01834 backbone) using a universal primer pair 
+  
+.. note::
+  For PCR amplification, these primers bind to the 5' and 3' beta globin UTR, respectively.  
+  The forward and reverse primers also encode the T7 polymerase promoter and the polyA tail, respectively. 
+
+
+MluI digested template
+------------------------
+
+.. note:: 
+  You should get about 1 µg (100 ng/µL, 10 µL) of IVT template using this method which is good for 3 IVT reactions (each IVT gives ~50-60 µg so at 100ng/96-well, this should give modRNA for ~15-18 plates)
+
+
+1. Combine the following in a PCR tube. Add Elga water to reach a total volume of 50 uL:
+
+  =================== ===========
+  Reagent             Amount      
+  =================== =========== 
+  DNA IVT plasmid     ~1 µg 
+  rCutSmart buffer     5 µL 
+  MluI                 1 µL  
+  rSAP                 1 µL       
+  Elga water           X µL       
+  **Total**           **50 µL**
+  =================== =========== 
+
+  .. note::
+      rSAP dephosphorylates 5' DNA ends to prevent re-ligation of digested product
+
+2. Incubate the mixture at 37ºC in the water bath for 1 hour.
+   
+3. :doc:`PCR clean-up <dna_cleanup>` the linearized template DNA and use for downstream IVT reactions. Elute in ~10 µL.
+
+
+
+
 
 PCR-amplified template
 -------------------------
@@ -55,30 +82,6 @@ PCR-amplified template
 
 
 4. Perform the PCR outlined in step 1, substituting the Plasmid Template DNA with the PCR-generated linear template DNA. Scale-up accordingly to generate the amount of linear IVT template needed for your IVT reaction. Store unused linear PCR template in the IVT box and use as needed.  
-
-MluI digested template
-------------------------
-
-.. note:: 
-  You should get about 1 µg (100 ng/µL, 10 µL) of IVT template using this method which is good for 3 IVT reactions (each IVT gives ~50-60 µg so at 100ng/96-well, this should give modRNA for ~15-18 plates)
-
-
-1. Combine the following in a PCR strip tube:
-
-  =================== =========== =========
-  Reagent             Amount      Notes
-  =================== =========== =========
-  DNA IVT plasmid     ~1 µg 
-  rCutSmart buffer     5 µL 
-  MluI                 1 µL  
-  rSAP                 1 µL        Dephosphorylates 5\' DNA ends to prevent re-ligation of digested product
-  Elga water           X µL        Add Elga water to reach total volume
-  **Total**           **50 µL**
-  =================== =========== =========
-
-2. Incubate the mixture at 37ºC in the water bath for 1 hour.
-   
-3. PCR clean-up the linearized template DNA and use for downstream IVT reactions. Elute in ~10 µL.
 
 
 

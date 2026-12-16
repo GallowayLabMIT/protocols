@@ -1,5 +1,5 @@
 =================
-modRNA synthesis
+modRNA IVT
 =================
 
 
@@ -30,12 +30,14 @@ The protocol for IVT is adapted from the `NEB HiScribe protocol <https://www.neb
   Wear a blue lab coat and wipe down area and pipets before starting.
   Use barrier tips when handling any of the reagents (nucleosides, buffers, enzymes).
 
-1. Thaw the necessary kit components, gently invert to mix, and microfuge to collect solutions to tube bottoms.
+
+1. Prepare DNA IVT template according to :doc:`this protocol <DNA_template_design>`
+2. Thaw the necessary kit components, gently invert to mix, and microfuge to collect solutions to tube bottoms.
 
 .. note:: 
    DTT, dNTPs, and CleanCap can be thawed at room temp. If making a master mix, do not add the T7 polymerase to it. Add this separately to each tube.
 
-2. Assemble the IVT reaction at room temperature (total volume = 20 µL):
+3. Assemble the IVT reaction at room temperature (total volume = 20 µL):
 
 ================================= =================================================
   Component                          Amount
@@ -54,45 +56,19 @@ The protocol for IVT is adapted from the `NEB HiScribe protocol <https://www.neb
  Total                              20 µL
 ================================= =================================================  
 
-3. Gently mix reactions, microfuge, and incubate at 37°C in a thermoblock for 2-4 hours (longer incubation times recommended for transcripts >3 kb).
+4. Gently mix reactions, microfuge, and incubate at 37°C in a thermoblock for 2-4 hours (longer incubation times recommended for transcripts >3 kb).
 
 .. note:: The reaction should be cloudy if successful. The ECIPP is a pyrophosphatase to counter pyrophosphates which will precipitate with magnesium and decrease IVT efficiency but even with the ECIPP, it will precipitate and look cloudy if successful.
 
-4. Optional: post IVT, you can treat you sample with DNase I if your application cannot tolerate residual amounts of DNA template. Add 30 µL nuclease-free water and 2 µL DNase I per reaction, and incubate at 37°C for 30 min. 
+5. Post IVT, treat your sample with DNase I to remove the DNA template. Add 30 µL nuclease-free water and 2 µL DNase I per reaction, and incubate at 37°C for 30 min. 
    
-5. Purify modRNA with `NEB Monarch RNA Cleanup Kit <https://www.neb.com/products/t2050-monarch-rna-cleanup-kit-500-ug#Protocols,%20Manuals%20&%20Usage>`_ following manual provided in kit and elute with 60 uL of nuclease-free water
-6. Nanodrop samples (for a 20 µL reaction, one should expect ~50-60 micrograms of RNA). 
-7. Set aside a small aliquot (~500 ng) of modRNA for quality control testing.
+6. Purify modRNA with `NEB Monarch RNA Cleanup Kit <https://www.neb.com/products/t2050-monarch-rna-cleanup-kit-500-ug#Protocols,%20Manuals%20&%20Usage>`_ following manual provided in kit and elute with 60 uL of nuclease-free water
+7. Nanodrop samples (for a 20 µL reaction, one should expect ~50-60 micrograms of RNA). 
+8. Set aside a small aliquot (~500 ng) of modRNA for quality control testing (see :doc:`IVT quality control <RNA_gel>`)
 
-8. Aliquot remaining modRNA into single-use tubes (scale appropriately for your experiment) and store in -80 C. We have a common box for
+9. Aliquot remaining modRNA into single-use tubes (scale appropriately for your experiment) and store in -80 C. We have a common box for
     synthesized modRNA in Elsa. If ~2,400 ng aliquots, you'll have ~20 aliquots.
 
- 
-
-
-IVT Quality Control (RNA Gel Electrophoresis)
-----------------------------------------------
-It is important after synthesizing modRNA that one checks the product is the expected length. The easiest way to do this
-is to run a small sample of the product on an agarose gel.
-
-
-1.  Prepare an :doc:`agarose gel <gel_electrophoresis>` with SYBR safe. Let cool for at least 30 minutes.
-
-  .. important:: 
-    Ethidium bromide does not stain ssRNA very well, prepare your gel using SYBR safe! Dilute SYBR safe 10,000x.
-
-
-2.  Prepare RNA samples for gel electrophoresis. Add the RNA sample to a PCR tube containing 8 µL of NEB 2X RNA Loading Dye (blue reagent).
-
-  .. note:: 
-    You want >500 ng RNA to resolve on SYBR safe gel.
-
-3.  In parallel, prep a `ssRNA ladder <https://www.neb.com/products/n0362-ssrna-ladder#Product%20Information>`_ to serve as a standard. Use 2 µL ssRNA + 8 µL RNA loading dye.
-4.  Incubate samples and ssRNA ladder at 90 C for 3 minutes, and immediately place on ice for 2 minutes. This is to denature RNA secondary structure so it can be resolved on a native agarose gel.
-5.  Run your denatured RNA samples on a gel to confirm product size. 
-
- .. note::
-        The length of the modRNA **IS NOT** the length of the plasmid. The length can be calculated from the T7 promoter to the MluI digest site on the plasmid map. This is around ~1600 bp less than the total plasmid size. 
 
 
  
