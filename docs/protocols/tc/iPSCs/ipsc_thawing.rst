@@ -1,4 +1,4 @@
-Human iPSC freezing and thawing
+Human iPSC Freezing and Thawing
 =====================
 
 Freezing

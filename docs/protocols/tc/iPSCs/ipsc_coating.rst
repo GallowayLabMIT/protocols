@@ -1,4 +1,4 @@
-Human iPSC plate coatings
+Human iPSC Plate Coatings
 ==========================
 
 Coating plates with Geltrex

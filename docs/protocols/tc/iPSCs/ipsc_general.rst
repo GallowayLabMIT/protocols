@@ -1,4 +1,4 @@
-Culturing Human iPSCs
+Human iPSCs Culture Tips
 ========================
 
 - Change to fresh media *every other day* to keep the cells healthy. iPSCs are very metabolically active and can easily spontaneously differentiate, so if the media looks very yellow try refreshing with a larger volume.
