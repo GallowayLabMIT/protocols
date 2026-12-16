@@ -30,12 +30,14 @@ The protocol for IVT is adapted from the `NEB HiScribe protocol <https://www.neb
   Wear a blue lab coat and wipe down area and pipets before starting.
   Use barrier tips when handling any of the reagents (nucleosides, buffers, enzymes).
 
-1. Thaw the necessary kit components, gently invert to mix, and microfuge to collect solutions to tube bottoms.
+
+1. Prepare DNA IVT template according to :doc:`this protocol <DNA_template_design>`
+2. Thaw the necessary kit components, gently invert to mix, and microfuge to collect solutions to tube bottoms.
 
 .. note:: 
    DTT, dNTPs, and CleanCap can be thawed at room temp. If making a master mix, do not add the T7 polymerase to it. Add this separately to each tube.
 
-2. Assemble the IVT reaction at room temperature (total volume = 20 µL):
+3. Assemble the IVT reaction at room temperature (total volume = 20 µL):
 
 ================================= =================================================
   Component                          Amount
@@ -54,17 +56,17 @@ The protocol for IVT is adapted from the `NEB HiScribe protocol <https://www.neb
  Total                              20 µL
 ================================= =================================================  
 
-3. Gently mix reactions, microfuge, and incubate at 37°C in a thermoblock for 2-4 hours (longer incubation times recommended for transcripts >3 kb).
+4. Gently mix reactions, microfuge, and incubate at 37°C in a thermoblock for 2-4 hours (longer incubation times recommended for transcripts >3 kb).
 
 .. note:: The reaction should be cloudy if successful. The ECIPP is a pyrophosphatase to counter pyrophosphates which will precipitate with magnesium and decrease IVT efficiency but even with the ECIPP, it will precipitate and look cloudy if successful.
 
-4. Optional: post IVT, you can treat you sample with DNase I if your application cannot tolerate residual amounts of DNA template. Add 30 µL nuclease-free water and 2 µL DNase I per reaction, and incubate at 37°C for 30 min. 
+5. Post IVT, treat your sample with DNase I to remove the DNA template. Add 30 µL nuclease-free water and 2 µL DNase I per reaction, and incubate at 37°C for 30 min. 
    
-5. Purify modRNA with `NEB Monarch RNA Cleanup Kit <https://www.neb.com/products/t2050-monarch-rna-cleanup-kit-500-ug#Protocols,%20Manuals%20&%20Usage>`_ following manual provided in kit and elute with 60 uL of nuclease-free water
-6. Nanodrop samples (for a 20 µL reaction, one should expect ~50-60 micrograms of RNA). 
-7. Set aside a small aliquot (~500 ng) of modRNA for quality control testing.
+6. Purify modRNA with `NEB Monarch RNA Cleanup Kit <https://www.neb.com/products/t2050-monarch-rna-cleanup-kit-500-ug#Protocols,%20Manuals%20&%20Usage>`_ following manual provided in kit and elute with 60 uL of nuclease-free water
+7. Nanodrop samples (for a 20 µL reaction, one should expect ~50-60 micrograms of RNA). 
+8. Set aside a small aliquot (~500 ng) of modRNA for quality control testing.
 
-8. Aliquot remaining modRNA into single-use tubes (scale appropriately for your experiment) and store in -80 C. We have a common box for
+9. Aliquot remaining modRNA into single-use tubes (scale appropriately for your experiment) and store in -80 C. We have a common box for
     synthesized modRNA in Elsa. If ~2,400 ng aliquots, you'll have ~20 aliquots.
 
  
