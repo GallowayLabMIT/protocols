@@ -117,3 +117,18 @@ of 5 has yielded good results.
 DASIT iMN selection
 --------------------
 
+DASIT can be used to purify induced motor neurons (iMNs) from unconverted MEFs during the reprogramming process.
+DASIT must be integrated via retrovirus or lentivirus for the prolonged selection required.
+
+1. Set up MEF reprogramming according to this `protocol <platE_MEF_reprogramming>`
+2. Add DASIT retrovirus in addition to other viruses (SDDIR, LNI, etc.)
+3. At 7 days post infection, cells need to be reseeded in antibiotic. Dissociate cells using trypsin.
+    
+    * **96-well scale:** split each 96-well 1:2 and replate in media containing 50 ug/mL puro.
+    * **6-well:** reseed 300,000 EGFP+ cells into a PEI/Gelatin coated 6-well. Count cells with the hemocytometer and flow a small aliquot to assess %EGFP+.
+
+4. Media change cells into fresh antibiotic one day post replating.
+5. Media change cells every other day and perform 1/2 media changes every day from day 11 onward.
+
+.. important::
+    See the `DASIT methods <https://doi.org/10.64898/2026.02.22.707289>`_ for the full protocol

@@ -39,7 +39,7 @@ There are several dissociation reagents with different use cases.
 - `Gentle Cell Dissociation Reagent <https://www.stemcell.com/products/gentle-cell-dissociation-reagent.html>`_ (GCDR): non-enzymatic dissociation to single cells; preferred over harsher, enzymatic treatments like Accutase; stored at room temperature
 - `Accutase <https://www.sigmaaldrich.com/US/en/product/sigma/a6964>`_: enzymatic dissociation to single cells; stored long-term at -20ºC, and working aliquots are stored at 4ºC
 
-See dissociation protocols for :doc:`ReLeSR <ipsc_dissociation>`, :doc:`GCDR <gcdr-ipsc_dissociation>`, and :doc:`Accutase <accutase-ipsc_dissociation>`.
+See dissociation protocols for :doc:`ReLeSR <ipsc_dissociation>`, :doc:`GCDR <ipsc_dissociation>`, and :doc:`Accutase <ipsc_dissociation>`.
 
 **Survival-promoting small molecules**
 
