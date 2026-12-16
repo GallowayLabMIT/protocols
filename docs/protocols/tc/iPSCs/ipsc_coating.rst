@@ -1,34 +1,6 @@
 Human iPSC Plate Coatings
 ==========================
 
-Coating plates with Geltrex
----------------------------
-
-.. important:: Plates require at least 1 hour to coat, so start early or make extras up to a week ahead of time!
-
-Geltrex is stored in aliquots sufficient to coat an entire plate, and once thawed, it must be used immediately. If you do not need an entire plate coated, you can either
-coat extra wells of a new plate and store that plate at 4ºC or coat your entire plate and use the extra wells later (e.g., for the next passage). 
-Wells with Geltrex + additional DMEM/F12 should still be good as long as the liquid has not evaporated too much and exposed the surface.
-
-1. Thaw Geltrex at 4ºC, on ice (use the designated TC styrofoam for ice), or quickly at room temperature.
-
-   - Thaw one tube (50X, 120 µL aliquot) per 6-well plate to coat. It is recommended to do no more than 2 at a time to avoid unintentional gelling.
-   - Flick the tube to mix as it thaws and to speed up the process.
-   - While the Geltrex is thawing, prepare other materials in the BSC: 6-well plate(s), 15mL conical, DMEM/F12.
-
-2. Prepare a 15 mL conical with 6 mL DMEM/F12. Immediately once the Geltrex has thawed, pipet it into the prepared 15 mL conical. Pipet 1 mL of the DMEM/F12 mix back into the Geltrex tube to wash out any residual solution and return the liquid to the conical.
-3. With a serological pipette, pipet up and down once, then dispense 1 mL per well into the 6-well plate. Rock the plate to coat the entire surface.
-4. Incubate the plate at 37ºC for 1 hour to coat.
-
-   - *If using same-day*: Leave the plate in the incubator until use.
-   - *If preparing ahead*: Add an additional 1-2x volume of DMEM/F12 to each well. Parafilm the plate, then store at 4ºC (Oaken). Plates can be stored at 4ºC for several weeks.
-
-.. note::
-   The official recommendation is to store coated plates at 4ºC for up to 2 weeks. As long as the liquid has not evaporated/condensed, the plates should be okay for several weeks longer.
-
-5. To use the plates, ensure they have been pre-warmed in the incubator. Immediately before seeding cells, aspirate the liquid from the coated well(s).
-
-
 .. _laminin-521-coating:
 
 Coating plates with Laminin-521
@@ -67,3 +39,38 @@ Protocol
 +---------------------+-----------------------------+--------------------+-------------------+-----------------+
 | 96-well             |    0.32                     |      70            |  3.5              |     66.5        |
 +---------------------+-----------------------------+--------------------+-------------------+-----------------+
+
+
+
+Coating plates with Geltrex
+---------------------------
+
+.. important:: Plates require at least 1 hour to coat, so start early or make extras up to a week ahead of time!
+
+Geltrex is stored in aliquots sufficient to coat an entire plate, and once thawed, it must be used immediately. If you do not need an entire plate coated, you can either
+coat extra wells of a new plate and store that plate at 4ºC or coat your entire plate and use the extra wells later (e.g., for the next passage). 
+Wells with Geltrex + additional DMEM/F12 should still be good as long as the liquid has not evaporated too much and exposed the surface.
+
+1. Thaw Geltrex at 4ºC, on ice (use the designated TC styrofoam for ice), or quickly at room temperature.
+
+   - Thaw one tube (50X, 120 µL aliquot) per 6-well plate to coat. It is recommended to do no more than 2 at a time to avoid unintentional gelling.
+   - Flick the tube to mix as it thaws and to speed up the process.
+   - While the Geltrex is thawing, prepare other materials in the BSC: 6-well plate(s), 15mL conical, DMEM/F12.
+
+2. Prepare a 15 mL conical with 6 mL DMEM/F12. Immediately once the Geltrex has thawed, pipet it into the prepared 15 mL conical. Pipet 1 mL of the DMEM/F12 mix back into the Geltrex tube to wash out any residual solution and return the liquid to the conical.
+3. With a serological pipette, pipet up and down once, then dispense 1 mL per well into the 6-well plate. Rock the plate to coat the entire surface.
+4. Incubate the plate at 37ºC for 1 hour to coat.
+
+   - *If using same-day*: Leave the plate in the incubator until use.
+   - *If preparing ahead*: Add an additional 1-2x volume of DMEM/F12 to each well. Parafilm the plate, then store at 4ºC (Oaken). Plates can be stored at 4ºC for several weeks.
+
+.. note::
+   The official recommendation is to store coated plates at 4ºC for up to 2 weeks. As long as the liquid has not evaporated/condensed, the plates should be okay for several weeks longer.
+
+5. To use the plates, ensure they have been pre-warmed in the incubator. Immediately before seeding cells, aspirate the liquid from the coated well(s).
+
+Coating plates with Matrigel
+-------------------------------
+
+
+TBD
