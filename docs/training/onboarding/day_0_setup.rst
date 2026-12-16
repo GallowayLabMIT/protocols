@@ -138,7 +138,7 @@ After being given access:
 2. Bookmark the web version here: https://mitprod.sharepoint.com/sites/GallowayLab/Shared%20Documents
 3. On the web version, select the **Sync** button in the top tab:
 
-    .. image:: img/onedrive_sync.png
+    .. image:: img/onedrive_sync_2026.png
         :alt: The sync button is the fourth button across.
 
 4. This will trigger the OneDrive software you installed. It will ask you for a local folder
