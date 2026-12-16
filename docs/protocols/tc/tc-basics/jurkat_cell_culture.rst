@@ -10,7 +10,7 @@ Complete culture medium consists of:
 
 * Roswell Park Memorial Institute (RPMI) 1640 medium
 * 10% fetal bovine serum (FBS)
-* 1% penicillin–streptomycin (also optional)
+* 1% pen/strep (also optional)
 
 .. note::
 
