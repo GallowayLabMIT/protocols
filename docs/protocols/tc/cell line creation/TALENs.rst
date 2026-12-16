@@ -58,7 +58,10 @@ iPSC line creation using TALENs
 293T and U2-OS line creation using TALENs
 -------------------------------------------
 
-TALENs have also been used to edit HEK293Ts and U2-OS cells int he lab. Recommended seeding densities for 304-40% confluency the next day are listed below:
+TALENs have also been used to edit HEK293Ts and U2-OS cells int he lab. Recommended seeding densities for 30-40% confluency the next day are listed below:
+
+*Note: Justin has seen high toxicity in HEK293Ts when transfecting TALEN plasmids with PEI, so it is recommended to double this seeding density to account for cell death. 
+Alternatively, the CLYBL-targeting TALENs have been cloned into the IVT backbone for modRNA delivery (pKG5897 and pKG5898), but this is still being validated.*
 
 =========       ============================
 Cell type       Seeding amount (per 96 well)
