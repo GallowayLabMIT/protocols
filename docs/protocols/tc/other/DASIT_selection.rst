@@ -1,4 +1,4 @@
-DASIT 
+DASIT Selection
 ===============
 
 Background
@@ -70,8 +70,43 @@ Below is a table of to most-used functional DASIT selection constructs in the la
 DASIT modRNA selection
 -----------------------
 
+Selection using DASIT modRNA works particularly well for iPSCs, but not as well for other cell types that take longer to kill (i.e. 293Ts).
+
+1. Follow protocols for :doc:`iPSC modRNA transfection <ipsc_transfection>`
+2. 1 dpt: Perform a full media change. Include antibiotic in this media.
+
+   * **Puro:** 1:1000 dilution
+   * **Zeocin:** 1:6666 dilution
+  
+3. 2 dpt: Refresh antibiotic media.
+4. 3 dpt+: Remove antibiotic media. Allow cells to outgrow 3-4 days before passaging/use in downstream experiments.
+
+.. note::
+    If there is significant death in the well, it may take longer for cells to outgrow. You can passage cells at ~50% confluency to a new well to
+    aid in growth.
+
+DASIT Lentiviral/Retroviral selection
+--------------------------------------
+
+If prolonged selection is needed, integration of the DASIT module is preferred. Integration of the DASIT module at a multiplicity of infection (MOI)
+of 5 has yielded good results.
+
+1. Follow protocols for :doc:`virus production <virus_production>` and :doc:`titering <viral_titer>`
+2. Infect cells to be selected with DASIT at MOI 5
+3. Allow cells to expand for 1-2 days.
+4. Reseed cells at a lower density (i.e. 20,000 per 96-well) into antibiotic containing media. Typical antibiotic concentrations that work well for 293Ts are listed below:
+   
+   * **Puro:** 20-40 ug/mL
+   * **Zeocin:** 0.5-1 mg/mL
+   * **Blasticidin:** 10-20 ug/mL
+
+.. important:: 
+    If selecting 293Ts with Zeocin, allow cells to settle for 4-6 hours and then place on ice for 1-2 hours. This greatly increases the efficiency
+    of the selection. You can also use HEPES buffered DMEM + 10% FBS to further increase efficiency.
+
+5. Refresh antibiotic containing media every other day.
+6. Once selection is complete (8-10 days for Zeo/Blast, 6 days for Puro) remove antibiotic and use cells for downstream applications
 
 
-
-DASIT Lentiviral selection
----------------------------
+DASIT iMN selection
+--------------------

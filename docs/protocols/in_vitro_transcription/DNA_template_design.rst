@@ -1,6 +1,6 @@
 Design and preparation of DNA IVT template
 =============================================
-We currently have three harbors (pHAs) for IVT: 
+We currently have three harbors (pHAs) for IVT. pKG03198 and pKG01864 are compatible with BsaI Golden Gate of a pPV2: 
  
   * **pKG01834:** contains the 5' and 3' UTRs from the Pfizer-BioNTech COVID-19 vaccine
   * **pKG01864:** contains human beta globin 5' and 3' UTRs 
@@ -8,15 +8,6 @@ We currently have three harbors (pHAs) for IVT:
 
 .. important::
   Unless the Pfizer-BioTech UTRs are desired, one should only use **pKG3198** for designing new IVT templates.
-
-
-Creating a new IVT template plasmid
--------------------------------------
-pKG03198 is compatible with existing pPV2s for BsaI Golden Gate cloning, as is pKG01864.
-
-If a desired CDS is not available, you can either:
-1. Make a pPV2 
-2. Clone directly into pKG03198.
 
 
 Generating linear DNA IVT templates
@@ -27,10 +18,9 @@ There are two ways to generate a linear DNA IVT template:
 1. MluI digestion (pKG03198 backbone) or 
 2. PCR amplification (pKG01864 or pKG01834 backbone) using a universal primer pair 
   
-  .. note::
-    For PCR amplification, these primers bind to the 5' and 3' beta globin UTR, respectively.  
-    The forward and reverse primers also encode the T7 polymerase promoter and the polyA tail, respectively. 
-
+.. note::
+  For PCR amplification, these primers bind to the 5' and 3' beta globin UTR, respectively.  
+  The forward and reverse primers also encode the T7 polymerase promoter and the polyA tail, respectively. 
 
 
 MluI digested template
