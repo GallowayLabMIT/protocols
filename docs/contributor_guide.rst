@@ -291,7 +291,7 @@ be Adobe Acrobat, with the generated PDF open) and run:
 
 ::
 
-  python build.by --force-rebuild
+  python build.py --force-rebuild
 
 Adding this flag deletes the ``output`` folder and recreates it. You can also do this manually
 to recreate "rebuild" behavior.
