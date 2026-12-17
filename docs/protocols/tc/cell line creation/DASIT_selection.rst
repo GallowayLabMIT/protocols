@@ -34,6 +34,8 @@ DASIT constructs
 ----------------------------
 
 DASIT constructs consist of 2-3 essential modules:
+
+
 1. Destabilized or conditionally stable nanobody
 2. Selection/functional module (antibiotic resistance marker, recombinase, etc)
 3. (Optional) Identification marker
@@ -120,7 +122,7 @@ DASIT iMN selection
 DASIT can be used to purify induced motor neurons (iMNs) from unconverted MEFs during the reprogramming process.
 DASIT must be integrated via retrovirus or lentivirus for the prolonged selection required.
 
-1. Set up MEF reprogramming according to this `protocol <platE_MEF_reprogramming>`
+1. Set up MEF reprogramming according to this :doc:`protocol <platE_MEF_reprogramming>`
 2. Add DASIT retrovirus in addition to other viruses (SDDIR, LNI, etc.)
 3. At 7 days post infection, cells need to be reseeded in antibiotic. Dissociate cells using trypsin.
     

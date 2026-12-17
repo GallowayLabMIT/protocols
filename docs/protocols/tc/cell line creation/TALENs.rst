@@ -76,4 +76,4 @@ U2-OS           7.5k cells
 
 **Day 1:** Perform a full media change. Allow cells to outgrow.
 
-**Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream `clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)  
+**Day 2-3:** Once cells reach 80% confluency, passage cells and proceed to downstream :doc:`clonal selection protocols <clonal_isolation>` (DASIT, colony-picking, flow sorting, dilution, etc.)  
