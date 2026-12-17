@@ -6,7 +6,8 @@ Instrument Use and Core Facility Access
     :maxdepth: 2
     :glob:
     
-    */index
+    attune/index
     keyence/*
+    nikon/index
+    imaging_analysis/index
     core_facilities/*
-    

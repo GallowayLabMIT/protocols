@@ -8,6 +8,5 @@ Biochemical and analytical protocols
 
    genomics_sequencing/index
    staining_labeling/index
-   imaging_analysis/index
    other/index
    

@@ -1,5 +1,5 @@
 Specialized coatings for neurons
----------------------------------------
+================================
 
 To improve adhesion of neurons, it is not uncommon to use 2 coatings. Usually coating options are:
 

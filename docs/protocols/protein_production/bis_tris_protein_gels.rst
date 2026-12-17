@@ -32,50 +32,53 @@ Required stock solutions
   Ammonium persulfate       10%                 100
   ======================== =================== ==========================
 
-
-Casting protocol
-----------------
-
 .. warning::
 
-    The acrylamide monomers used here are toxic. Read the
-    `SDS <https://www.fishersci.com/store/msds?partNumber=BP14081&productDescription=ACRYLAMIDE%3ABISACRYLAMIDE+29%3A1&vendorId=VN00033897&countryCode=US&language=en>`_.
+  The acrylamide monomers used here are toxic. Read the
+  `SDS <https://www.fishersci.com/store/msds?partNumber=BP14081&productDescription=ACRYLAMIDE%3ABISACRYLAMIDE+29%3A1&vendorId=VN00033897&countryCode=US&language=en>`_.
 
-    Perform polymerization steps with a lab coat in a fume hood, and collect rinse waste in
-    a waste container.
+  Perform polymerization steps with a lab coat in a fume hood, and collect rinse waste in
+  a waste container.
 
-1. Prepare 1X resolving and stacking buffers. These buffers can be stored
-   in the refrigerator for several weeks. Recipes given here for enough for 2 0.75mm gels.
+.. warning::
+  APS also must be collected as a separate waste stream.
 
-   **Resolving buffer:** ~3 mL per gel (6.5 mL total):
 
-   =======================    ===========  =====================
-   Component                   Volume       Final concentration
-   =======================    ===========  =====================
-   3x bis-Tris gel buffer       2.2 mL         1x
-   40% Acrylamide stock         1.3 mL         8%
-   DI water                     3 mL
-   =======================    ===========  =====================
+Prepare solutions
+-----------------
 
-   **Stacking buffer:**  ~1.2 mL per gel (2.5 mL total):
+Prepare 1X resolving and stacking buffers. These buffers can be stored
+in the refrigerator for several weeks. Recipes given here for enough for two 0.75-mm gels.
 
-   =======================    ===========  =============================
-   Component                   Volume       Final concentration
-   =======================    ===========  =============================
-   3x bis-Tris gel buffer       0.83 mL         1x
-   40% Acrylamide stock         0.32 mL        5%
-   DI water                     1.36 mL
-   Bromophenol blue             50 uL          (enough to give color)
-   =======================    ===========  =============================
+**Resolving buffer:** ~3 mL per gel (6.5 mL total):
+
+=======================    ===========  =====================
+Component                   Volume       Final concentration
+=======================    ===========  =====================
+3x bis-Tris gel buffer       2.2 mL         1x
+40% Acrylamide stock         1.3 mL         8%
+DI water                     3 mL
+=======================    ===========  =====================
+
+**Stacking buffer:**  ~1.2 mL per gel (2.5 mL total):
+
+=======================    ===========  =============================
+Component                   Volume       Final concentration
+=======================    ===========  =============================
+3x bis-Tris gel buffer       0.83 mL         1x
+40% Acrylamide stock         0.32 mL        5%
+DI water                     1.36 mL
+Bromophenol blue             50 uL          (enough to give color)
+=======================    ===========  =============================
 
 
 Gel casting setup
 -----------------
-In-lab, we have the ability to cast two gels simultaneous; this is recommended even if you only
+In lab, we have the ability to cast two gels simultaneously; this is recommended even if you only
 need one, so that you have a backup in case of pouring mishaps. Our gel runner also requires two
 poured gels to properly seal.
 
-Gels can be stored in zip-lock bags in the fridge for at least several days.
+Gels can be stored in a sealed plastic bag in the fridge for at least several days.
 
 1. Locate two 0.75mm spacer plates and two short glass plates.
 2. Use ethanol and a Kimwipe to clean both glass surfaces.

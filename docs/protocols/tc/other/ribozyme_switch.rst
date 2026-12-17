@@ -1,5 +1,5 @@
 ============================================================================
-Transgene expression control through ribozyme switch (96-well plate version)
+Regulating expression with a ribozyme switch
 ============================================================================
 
 Materials
